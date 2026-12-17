@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>BlendBrowser</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+html,body{margin:0;height:100%;overflow:hidden;}
+body{box-sizing:border-box;display:flex;flex-direction:column;padding:0 clamp(16px,4.4vw,36px);
+  font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;color:#f3f6f6;
+  background-color:#0b1716;
+  background-image:linear-gradient(rgba(79,191,188,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(79,191,188,.13) 1px,transparent 1px);
+  background-size:24px 24px;background-position:-1px -1px;}
+.top{flex:0 0 88px;display:flex;align-items:center;justify-content:space-between;gap:16px;}
+.mark{display:flex;align-items:center;gap:12px;font-size:24px;line-height:1;letter-spacing:-.02em;color:#fff;white-space:nowrap;}
+.mark img{width:44px;height:44px;display:block;}
+.mark b{font-weight:700;}
+.eyebrow{font:400 11px/1.4 Consolas,Menlo,"Courier New",monospace;letter-spacing:.08em;text-transform:uppercase;color:#7fc9c6;text-align:right;}
+.stage{flex:1;display:flex;align-items:center;padding-bottom:clamp(20px,4vw,40px);}
+.box{box-sizing:border-box;width:100%;background:#071413;border:2px solid #0e7c7b;padding:clamp(20px,4.4vw,36px);}
+h1{margin:0 0 clamp(12px,2vw,18px) 0;font-size:clamp(30px,6.8vw,56px);line-height:1.02;letter-spacing:-.03em;font-weight:700;color:#fff;}
+p{margin:0;font-size:clamp(13px,1.95vw,16px);line-height:1.55;color:#cfdad9;max-width:46em;}
+@media (max-width:560px){.eyebrow{display:none;}.mark{font-size:20px}.mark img{width:36px;height:36px}}
+</style></head>
+<body>
+<div class="top">
+  <div class="mark"><img src="blendbrowser-logo-on-dark.svg" alt="BlendBrowser logo"><span><b>Blend</b>Browser</span></div>
+  <div class="eyebrow">Free Blender add-on &nbsp;/&nbsp; Windows 10 and 11</div>
+</div>
+<div class="stage"><div class="box">
+  <h1>Your browser,<br>inside Blender.</h1>
+  <p>BlendBrowser docks the Chrome or Edge already on your computer into a Blender area. It doesn't bring its own browser engine, it sends nothing to us, and all of its code is open to read.</p>
+</div></div>
+</body></html>
