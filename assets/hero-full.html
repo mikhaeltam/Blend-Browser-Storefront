@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>BlendBrowser</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+html,body{margin:0;height:100%;overflow:hidden;}
+*{box-sizing:border-box;}
+body{display:flex;flex-direction:column;justify-content:space-evenly;padding:0 clamp(16px,4.4vw,36px) clamp(12px,3vw,28px);
+  font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;color:#f3f6f6;
+  background-color:#0b1716;
+  background-image:linear-gradient(rgba(79,191,188,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(79,191,188,.13) 1px,transparent 1px);
+  background-size:24px 24px;background-position:-1px -1px;}
+.mono{font-family:Consolas,Menlo,"Courier New",monospace;letter-spacing:.08em;text-transform:uppercase;}
+.top{flex:0 0 auto;height:88px;display:flex;align-items:center;justify-content:space-between;gap:16px;}
+.mark{display:flex;align-items:center;gap:12px;font-size:24px;line-height:1;letter-spacing:-.02em;color:#fff;white-space:nowrap;}
+.mark img{width:44px;height:44px;display:block;}
+.mark b{font-weight:700;}
+.eyebrow{font-size:11px;line-height:1.4;color:#7fc9c6;text-align:right;}
+.panel{background:#071413;border:2px solid #0e7c7b;}
+.box{padding:clamp(20px,4.4vw,36px);}
+h1{margin:0 0 clamp(12px,2vw,18px) 0;font-size:clamp(30px,6.8vw,56px);line-height:1.02;letter-spacing:-.03em;font-weight:700;color:#fff;}
+.box p{margin:0;font-size:clamp(13px,1.95vw,16px);line-height:1.55;color:#cfdad9;max-width:46em;}
+video{display:block;width:100%;height:auto;aspect-ratio:1660/848;background:#061616;}
+.cap{display:flex;gap:16px;padding:14px clamp(14px,2.4vw,20px) 16px;border-top:2px solid #0e7c7b;}
+.cap .fig{flex:0 0 auto;width:64px;font-size:11px;line-height:1.9;color:#7fc9c6;}
+.cap h2{margin:0 0 4px;font-size:clamp(14px,2vw,17px);line-height:1.25;letter-spacing:-.02em;font-weight:700;color:#fff;}
+.cap p{margin:0;font-size:clamp(12px,1.6vw,13px);line-height:1.55;color:#a9b8b6;}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid #2f4a48;}
+.facts>div{padding:14px clamp(12px,2vw,18px);border-right:1px solid #2f4a48;background:#071413;}
+.facts>div:last-child{border-right:0;}
+.facts .k{font-size:11px;line-height:1.4;color:#7f9493;margin-bottom:6px;}
+.facts .v{font-size:clamp(13px,1.9vw,16px);font-weight:700;line-height:1.3;color:#f3f6f6;}
+.gap{flex:0 0 auto;height:clamp(14px,2.4vw,20px);}
+@media (max-width:560px){
+  .eyebrow{display:none;}.mark{font-size:20px}.mark img{width:36px;height:36px}
+  .facts{grid-template-columns:repeat(2,1fr);}
+  .facts>div:nth-child(2){border-right:0;}
+  .facts>div:nth-child(-n+2){border-bottom:1px solid #2f4a48;}
+  .cap .fig{display:none;}
+}
+</style></head>
+<body>
+<div class="top">
+  <div class="mark"><img src="blendbrowser-logo-on-dark.svg" alt="BlendBrowser logo"><span><b>Blend</b>Browser</span></div>
+  <div class="eyebrow mono">Free Blender add-on &nbsp;/&nbsp; Windows 10 and 11</div>
+</div>
+<div>
+  <div class="panel box">
+    <h1>Your browser,<br>inside Blender.</h1>
+    <p>BlendBrowser docks the Chrome or Edge already on your computer into a Blender area. It doesn't bring its own browser engine, it sends nothing to us, and all of its code is open to read.</p>
+  </div>
+  <div class="gap"></div>
+  <div class="panel">
+    <video autoplay loop muted playsinline src="../tutorial-follow-along.mp4"></video>
+    <div class="cap"><div class="fig mono">Fig.&nbsp;01</div><div>
+      <h2>Follow a tutorial in one area while you work in the next</h2>
+      <p>A YouTube tutorial plays in a Browser area on the right while the same steps are built in the Shader Editor on the left. Pause it, scrub back, and keep working without switching windows.</p>
+    </div></div>
+  </div>
+  <div class="gap"></div>
+  <div class="facts">
+    <div><div class="k mono">Editor type</div><div class="v">Browser</div></div>
+    <div><div class="k mono">Uses</div><div class="v">Chrome or Edge</div></div>
+    <div><div class="k mono">Blender</div><div class="v">4.2 and newer</div></div>
+    <div><div class="k mono">System</div><div class="v">Windows 10 / 11</div></div>
+  </div>
+</div>
+</body></html>
