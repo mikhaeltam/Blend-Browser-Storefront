@@ -5,36 +5,40 @@
 html,body{margin:0;height:100%;overflow:hidden;}
 *{box-sizing:border-box;}
 body{display:flex;flex-direction:column;justify-content:space-evenly;padding:0 clamp(16px,4.4vw,36px) clamp(12px,3vw,28px);
-  font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;color:#f3f6f6;
-  background-color:#0b1716;
-  background-image:linear-gradient(rgba(79,191,188,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(79,191,188,.13) 1px,transparent 1px);
+  font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;color:#ece6d8;
+  background-color:#22201c;
+  background-image:linear-gradient(rgba(221,208,186,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(221,208,186,.08) 1px,transparent 1px);
   background-size:24px 24px;background-position:-1px -1px;}
 .mono{font-family:Consolas,Menlo,"Courier New",monospace;letter-spacing:.08em;text-transform:uppercase;}
 .top{flex:0 0 auto;height:88px;display:flex;align-items:center;justify-content:space-between;gap:16px;}
-.mark{display:flex;align-items:center;gap:12px;font-size:24px;line-height:1;letter-spacing:-.02em;color:#fff;white-space:nowrap;}
+.mark{display:flex;align-items:center;gap:12px;font-size:24px;line-height:1;letter-spacing:-.02em;color:#f3eee4;white-space:nowrap;}
 .mark img{width:44px;height:44px;display:block;}
 .mark b{font-weight:700;}
-.eyebrow{font-size:11px;line-height:1.4;color:#7fc9c6;text-align:right;}
-.panel{background:#071413;border:2px solid #0e7c7b;}
+.eyebrow{font-size:11px;line-height:1.4;color:#bfb49c;text-align:right;}
+.panel{background:#1a1815;border:2px solid #4a463d;}
+.panel.key{border-color:#7d8a68;}
 .box{padding:clamp(20px,4.4vw,36px);}
-h1{margin:0 0 clamp(12px,2vw,18px) 0;font-size:clamp(30px,6.8vw,56px);line-height:1.02;letter-spacing:-.03em;font-weight:700;color:#fff;}
-.box p{margin:0;font-size:clamp(13px,1.95vw,16px);line-height:1.55;color:#cfdad9;max-width:46em;}
-video{display:block;width:100%;height:auto;aspect-ratio:1660/848;background:#061616;}
-.cap{display:flex;gap:16px;padding:14px clamp(14px,2.4vw,20px) 16px;border-top:2px solid #0e7c7b;}
-.cap .fig{flex:0 0 auto;width:64px;font-size:11px;line-height:1.9;color:#7fc9c6;}
-.cap h2{margin:0 0 4px;font-size:clamp(14px,2vw,17px);line-height:1.25;letter-spacing:-.02em;font-weight:700;color:#fff;}
-.cap p{margin:0;font-size:clamp(12px,1.6vw,13px);line-height:1.55;color:#a9b8b6;}
-.facts{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid #2f4a48;}
-.facts>div{padding:14px clamp(12px,2vw,18px);border-right:1px solid #2f4a48;background:#071413;}
+h1{margin:0 0 clamp(12px,2vw,18px) 0;font-size:clamp(30px,6.8vw,56px);line-height:1.02;letter-spacing:-.03em;font-weight:700;color:#f3eee4;}
+.box p{margin:0;font-size:clamp(13px,1.95vw,16px);line-height:1.55;color:#d3cab8;max-width:46em;}
+.box p.why{margin:clamp(14px,2vw,18px) 0 0;font:12px/1.5 Consolas,Menlo,"Courier New",monospace;color:#bfb49c;}
+.why a{color:#e9e2d4;font-weight:700;text-decoration:none;border-bottom:1px solid #7d8a68;}
+.why a:hover{border-bottom-color:#e9e2d4;}
+video{display:block;width:100%;height:auto;aspect-ratio:1660/848;background:#14120f;}
+.cap{display:flex;gap:16px;padding:14px clamp(14px,2.4vw,20px) 16px;border-top:2px solid #4a463d;}
+.cap .fig{flex:0 0 auto;width:64px;font-size:11px;line-height:1.9;color:#bfb49c;}
+.cap h2{margin:0 0 4px;font-size:clamp(14px,2vw,17px);line-height:1.25;letter-spacing:-.02em;font-weight:700;color:#f3eee4;}
+.cap p{margin:0;font-size:clamp(12px,1.6vw,13px);line-height:1.55;color:#b3aa98;}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid #4a463d;}
+.facts>div{padding:14px clamp(12px,2vw,18px);border-right:1px solid #4a463d;background:#1a1815;}
 .facts>div:last-child{border-right:0;}
-.facts .k{font-size:11px;line-height:1.4;color:#7f9493;margin-bottom:6px;}
-.facts .v{font-size:clamp(13px,1.9vw,16px);font-weight:700;line-height:1.3;color:#f3f6f6;}
+.facts .k{font-size:11px;line-height:1.4;color:#a39983;margin-bottom:6px;}
+.facts .v{font-size:clamp(13px,1.9vw,16px);font-weight:700;line-height:1.3;color:#f3eee4;}
 .gap{flex:0 0 auto;height:clamp(14px,2.4vw,20px);}
 @media (max-width:560px){
   .eyebrow{display:none;}.mark{font-size:20px}.mark img{width:36px;height:36px}
   .facts{grid-template-columns:repeat(2,1fr);}
   .facts>div:nth-child(2){border-right:0;}
-  .facts>div:nth-child(-n+2){border-bottom:1px solid #2f4a48;}
+  .facts>div:nth-child(-n+2){border-bottom:1px solid #4a463d;}
   .cap .fig{display:none;}
 }
 </style></head>
@@ -44,9 +48,10 @@ video{display:block;width:100%;height:auto;aspect-ratio:1660/848;background:#061
   <div class="eyebrow mono">Free Blender add-on &nbsp;/&nbsp; Windows 10 and 11</div>
 </div>
 <div>
-  <div class="panel box">
+  <div class="panel key box">
     <h1>Your browser,<br>inside Blender.</h1>
     <p>BlendBrowser docks the Chrome or Edge already on your computer into a Blender area. It doesn't bring its own browser engine, it sends nothing to us, and all of its code is open to read.</p>
+    <p class="why" id="why" hidden>Free, and part of a wider set of Blender tools. <a id="whylink" target="_top">See why below &darr;</a></p>
   </div>
   <div class="gap"></div>
   <div class="panel">
@@ -64,4 +69,18 @@ video{display:block;width:100%;height:auto;aspect-ratio:1660/848;background:#061
     <div><div class="k mono">System</div><div class="v">Windows 10 / 11</div></div>
   </div>
 </div>
+<script>
+// ?why=<Superhive page address>#user-content-why shows the "See why below" line.
+// Only superhivemarket.com addresses are accepted, so the link can't be pointed elsewhere.
+try {
+  var w = new URLSearchParams(location.search).get("why");
+  if (w) {
+    var u = new URL(w);
+    if (u.protocol === "https:" && (u.hostname === "superhivemarket.com" || u.hostname.endsWith(".superhivemarket.com"))) {
+      document.getElementById("whylink").href = u.href;
+      document.getElementById("why").hidden = false;
+    }
+  }
+} catch (e) {}
+</script>
 </body></html>
