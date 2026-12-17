@@ -8,6 +8,9 @@ body{box-sizing:border-box;display:flex;align-items:center;padding:0 36px;
 /* Earthy neutrals. Old names (ink, teal) map to the new ones so older pages keep working. */
 body.char,body.ink{background-color:#22201c;color:#d3c9b4;
   background-image:linear-gradient(rgba(221,208,186,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(221,208,186,.09) 1px,transparent 1px);}
+/* The original teal-ink band, kept for "The header". */
+body.inkteal{background-color:#0b1716;color:#7fc9c6;
+  background-image:linear-gradient(rgba(79,191,188,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(79,191,188,.13) 1px,transparent 1px);}
 body.sage{background-color:#c9cdbb;color:#2b2822;
   background-image:linear-gradient(rgba(43,40,34,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(43,40,34,.10) 1px,transparent 1px);}
 body.olive,body.teal{background-color:#4b5340;color:#ece6d8;
@@ -16,7 +19,7 @@ body.olive,body.teal{background-color:#4b5340;color:#ece6d8;
 <body class="char"><span id="l"></span>
 <script>
 var q=new URLSearchParams(location.search);
-var t=q.get("t");if(["char","ink","sage","olive","teal"].indexOf(t)>=0)document.body.className=t;
+var t=q.get("t");if(["char","ink","inkteal","sage","olive","teal"].indexOf(t)>=0)document.body.className=t;
 var p=parseInt(q.get("p"),10);if(p>=0&&p<=80)document.body.style.padding="0 "+p+"px";
 document.getElementById("l").textContent=q.get("l")||"";
 </script>
