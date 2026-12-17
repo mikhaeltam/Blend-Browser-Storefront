@@ -5,17 +5,18 @@ html,body{margin:0;height:100%;overflow:hidden;}
 body{box-sizing:border-box;display:flex;align-items:center;padding:0 36px;
   font:400 11px/1.2 Consolas,Menlo,"Courier New",monospace;letter-spacing:.08em;text-transform:uppercase;
   background-size:24px 24px;background-position:-1px -1px;}
-body.ink {background-color:#0b1716;color:#7fc9c6;
-  background-image:linear-gradient(rgba(79,191,188,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(79,191,188,.13) 1px,transparent 1px);}
-body.sage{background-color:#b7c6bc;color:#071413;
-  background-image:linear-gradient(rgba(7,20,19,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(7,20,19,.10) 1px,transparent 1px);}
-body.teal{background-color:#0e7c7b;color:#ffffff;
-  background-image:linear-gradient(rgba(255,255,255,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.13) 1px,transparent 1px);}
+/* Earthy neutrals. Old names (ink, teal) map to the new ones so older pages keep working. */
+body.char,body.ink{background-color:#22201c;color:#d3c9b4;
+  background-image:linear-gradient(rgba(221,208,186,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(221,208,186,.09) 1px,transparent 1px);}
+body.sage{background-color:#c9cdbb;color:#2b2822;
+  background-image:linear-gradient(rgba(43,40,34,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(43,40,34,.10) 1px,transparent 1px);}
+body.olive,body.teal{background-color:#4b5340;color:#ece6d8;
+  background-image:linear-gradient(rgba(236,230,216,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(236,230,216,.10) 1px,transparent 1px);}
 </style></head>
-<body class="ink"><span id="l"></span>
+<body class="char"><span id="l"></span>
 <script>
 var q=new URLSearchParams(location.search);
-var t=q.get("t");if(t==="ink"||t==="sage"||t==="teal")document.body.className=t;
+var t=q.get("t");if(["char","ink","sage","olive","teal"].indexOf(t)>=0)document.body.className=t;
 var p=parseInt(q.get("p"),10);if(p>=0&&p<=80)document.body.style.padding="0 "+p+"px";
 document.getElementById("l").textContent=q.get("l")||"";
 </script>
