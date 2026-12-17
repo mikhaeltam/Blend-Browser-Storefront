@@ -5,60 +5,57 @@
 html,body{margin:0;height:100%;}
 html{overflow:hidden;}
 *{box-sizing:border-box;}
-/* Fits its iframe at desktop widths; on narrow screens the content scrolls inside it. */
-body{overflow-x:hidden;overflow-y:auto;padding:0 clamp(16px,4vw,32px) clamp(18px,3vw,28px);
+/* Laid out to fit its iframe at desktop widths; on narrow screens the content scrolls inside it. */
+body{overflow-x:hidden;overflow-y:auto;padding:0 clamp(16px,4vw,32px) clamp(20px,3vw,32px);
   font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif;color:#ece6d8;
   background-color:#262a21;
   background-image:linear-gradient(rgba(236,230,216,.075) 1px,transparent 1px),linear-gradient(90deg,rgba(236,230,216,.075) 1px,transparent 1px);
   background-size:24px 24px;background-position:-1px -1px;}
 a{color:inherit;}
 .mono{font-family:Consolas,Menlo,"Courier New",monospace;letter-spacing:.08em;text-transform:uppercase;}
-.label{height:46px;display:flex;align-items:center;font-size:11px;color:#d9d1bf;}
+.label{height:52px;display:flex;align-items:center;font-size:11px;color:#d9d1bf;}
 .panel{background:#1b1e17;border:2px solid #4c5442;}
 .panel.key{border-color:#8a9873;}
-.gap{height:16px;}
-.intro{padding:clamp(18px,3vw,24px) clamp(18px,3vw,26px);}
-.head{display:flex;align-items:center;gap:14px;margin:0 0 12px;}
-.check{flex:0 0 44px;width:44px;height:44px;border:2px solid #8a9873;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:700;color:#e9e2d4;}
-h2{margin:0;font-size:clamp(26px,4vw,34px);line-height:1.1;letter-spacing:-.02em;font-weight:700;color:#f3eee4;}
-.intro p{margin:0;font-size:clamp(14px,1.8vw,15px);line-height:1.6;color:#d3cab8;}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:stretch;}
-.repo{display:flex;flex-direction:column;text-decoration:none;overflow:hidden;}
-.repo .top{display:flex;align-items:center;gap:14px;padding:14px 16px;border-bottom:2px solid #4c5442;}
-.repo .top img{width:36px;height:36px;display:block;flex:0 0 auto;}
-.repo .k{font-size:10px;color:#b3aa98;margin:0 0 4px;}
-.repo .name{font-size:17px;font-weight:700;letter-spacing:-.01em;color:#f3eee4;margin:0;}
-.repo .shot{flex:1 1 auto;min-height:0;position:relative;overflow:hidden;background:#0d1117;}
-.repo .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top left;display:block;}
-.repo .d{margin:0;padding:12px 16px;font-size:12px;line-height:1.5;color:#b3aa98;border-top:2px solid #4c5442;}
+.gap{height:18px;}
+.intro{padding:clamp(20px,3.6vw,30px);}
+.head{display:flex;align-items:center;gap:16px;margin:0 0 16px;}
+.check{flex:0 0 52px;width:52px;height:52px;border:2px solid #8a9873;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:700;color:#e9e2d4;}
+h2{margin:0;font-size:clamp(28px,4.4vw,36px);line-height:1.1;letter-spacing:-.02em;font-weight:700;color:#f3eee4;}
+.intro p{margin:0;font-size:clamp(14px,1.9vw,16px);line-height:1.6;color:#d3cab8;}
+.repo{display:flex;text-decoration:none;}
+.repo .mark{flex:0 0 auto;width:96px;display:flex;align-items:center;justify-content:center;border-right:2px solid #4c5442;}
+.repo .mark img{width:48px;height:48px;display:block;}
+.repo .txt{padding:18px 22px;}
+.repo .k{font-size:11px;color:#b3aa98;margin:0 0 6px;}
+.repo .name{font-size:clamp(18px,2.6vw,22px);font-weight:700;letter-spacing:-.02em;color:#f3eee4;margin:0 0 6px;}
+.repo .d{font-size:13px;line-height:1.55;color:#b3aa98;margin:0;}
 .repo:hover .name{text-decoration:underline;text-decoration-color:#8a9873;text-underline-offset:4px;}
-.lists>div{padding:16px 18px;}
-.lists>div+div{border-top:1px solid #4c5442;}
-.k2{font-size:11px;color:#b3aa98;margin:0 0 10px;}
+.cols{display:grid;grid-template-columns:1fr 1fr;}
+.cols>div{padding:clamp(18px,3vw,26px);}
+.cols>div+div{border-left:1px solid #4c5442;}
+.k2{font-size:11px;color:#b3aa98;margin:0 0 14px;}
 ul{list-style:none;margin:0;padding:0;}
-li{position:relative;padding:0 0 0 18px;margin:0 0 7px;font-size:13px;line-height:1.5;color:#d3cab8;}
-li:last-child{margin-bottom:0;}
-li:before{content:"";position:absolute;left:0;top:6px;width:8px;height:8px;background:#8a9873;}
-.no li:before{content:"\00d7";background:none;width:auto;height:auto;top:-3px;font-size:16px;color:#e9e2d4;}
-.vhead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 10px;}
-.vlabel{font-size:11px;color:#d9d1bf;margin:0;}
-.verify .row{display:grid;grid-template-columns:22% 1fr;}
+li{position:relative;padding:0 0 0 20px;margin:0 0 10px;font-size:13px;line-height:1.55;color:#d3cab8;}
+li:before{content:"";position:absolute;left:0;top:7px;width:8px;height:8px;background:#8a9873;}
+.no li:before{content:"\00d7";background:none;width:auto;height:auto;top:-2px;font-size:16px;color:#e9e2d4;}
+.verify .row{display:grid;grid-template-columns:26% 1fr;}
 .verify .row+.row{border-top:1px solid #4c5442;}
-.verify .row>div{padding:12px 16px;}
+.verify .row>div{padding:14px 18px;}
 .verify .row>div+div{border-left:1px solid #4c5442;}
 .verify .t{font-size:11px;color:#d9d1bf;}
-.verify .v{font-size:13px;line-height:1.5;color:#e9e2d4;}
+.verify .v{font-size:13px;line-height:1.55;color:#e9e2d4;}
 .sha{font-family:Consolas,Menlo,"Courier New",monospace;font-size:12px;word-break:break-all;color:#f3eee4;}
-.small{margin:4px 0 0;font-size:12px;line-height:1.5;color:#b3aa98;}
+.small{margin:6px 0 0;font-size:12px;line-height:1.55;color:#b3aa98;}
 code{font-family:Consolas,Menlo,"Courier New",monospace;font-size:12px;color:#e9e2d4;}
-.btn{display:inline-block;padding:9px 16px;border:2px solid #8a9873;background:#1b1e17;font-family:Consolas,Menlo,"Courier New",monospace;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:#f3eee4;white-space:nowrap;}
+.vlabel{font-size:11px;color:#d9d1bf;margin:0 0 10px;}
+.btn{display:inline-block;margin-top:18px;padding:12px 20px;border:2px solid #8a9873;background:#1b1e17;font-family:Consolas,Menlo,"Courier New",monospace;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:#f3eee4;}
 .btn:hover{background:#2c3226;}
-@media (max-width:640px){
-  .two{grid-template-columns:1fr;}
-  .repo .shot{height:300px;flex:none;}
+@media (max-width:600px){
+  .cols{grid-template-columns:1fr;}
+  .cols>div+div{border-left:0;border-top:1px solid #4c5442;}
   .verify .row{grid-template-columns:1fr;}
   .verify .row>div+div{border-left:0;padding-top:0;}
-  .vhead{flex-direction:column;align-items:flex-start;}
+  .repo .mark{width:72px;}
 }
 </style></head>
 <body>
@@ -70,34 +67,33 @@ code{font-family:Consolas,Menlo,"Courier New",monospace;font-size:12px;color:#e9
 </div>
 <div class="gap"></div>
 
-<div class="two">
-  <a class="panel repo" href="https://github.com/mikhaeltam/Blend-Browser" target="_blank" rel="noopener">
-    <div class="top"><img src="github-mark-white.svg" alt="GitHub"><div>
-      <p class="k mono">Public repository</p>
-      <p class="name">mikhaeltam / Blend-Browser</p>
-    </div></div>
-    <div class="shot"><img src="github-repo-dark.jpg" alt="The BlendBrowser repository on GitHub"></div>
-    <p class="d">One Python file, about 1,150 lines, no third-party libraries. GPL-3.0-or-later.</p>
-  </a>
-  <div class="panel lists">
-    <div><p class="k2 mono">BlendBrowser does</p><ul>
-      <li>Start the Chrome or Edge already on your computer, as an ordinary browser window</li>
-      <li>Give it its own profile, kept in Blender's settings folder</li>
-      <li>Dock that window into a Blender area and keep it in place</li>
-      <li>Read an image from the clipboard when you press Paste as Reference</li>
-    </ul></div>
-    <div class="no"><p class="k2 mono">BlendBrowser doesn't</p><ul>
-      <li>Include a browser engine of its own</li>
-      <li>Touch your everyday browser's passwords, history or cookies</li>
-      <li>Open network ports or contact any server of ours</li>
-      <li>Record what you type, or collect analytics or usage data</li>
-    </ul></div>
+<a class="panel repo" href="https://github.com/mikhaeltam/Blend-Browser" target="_blank" rel="noopener">
+  <div class="mark"><img src="github-mark-white.svg" alt="GitHub"></div>
+  <div class="txt">
+    <p class="k mono">Public repository</p>
+    <p class="name">mikhaeltam / Blend-Browser</p>
+    <p class="d">Every line of BlendBrowser: one Python file, about 1,150 lines, no third-party libraries. GPL-3.0-or-later.</p>
   </div>
+</a>
+<div class="gap"></div>
+
+<div class="panel cols">
+  <div><p class="k2 mono">BlendBrowser does</p><ul>
+    <li>Start the Chrome or Edge already on your computer, as an ordinary browser window</li>
+    <li>Give it its own profile, kept in Blender's settings folder</li>
+    <li>Dock that window into a Blender area and keep it in place</li>
+    <li>Read an image from the clipboard when you press Paste as Reference</li>
+  </ul></div>
+  <div class="no"><p class="k2 mono">BlendBrowser doesn't</p><ul>
+    <li>Include a browser engine of its own</li>
+    <li>Touch your everyday browser's passwords, history or cookies</li>
+    <li>Open network ports or contact any server of ours</li>
+    <li>Record what you type, or collect analytics or usage data</li>
+  </ul></div>
 </div>
 <div class="gap"></div>
 
-<div class="vhead"><p class="vlabel mono">Verify it yourself</p>
-  <a class="btn" href="https://github.com/mikhaeltam/Blend-Browser" target="_blank" rel="noopener">View the code on GitHub &nbsp;&rarr;</a></div>
+<p class="vlabel mono">Verify it yourself</p>
 <div class="panel verify">
   <div class="row"><div class="t mono">License</div><div class="v">GPL-3.0-or-later, free and open source</div></div>
   <div class="row"><div class="t mono">Download check</div><div class="v">
@@ -105,6 +101,8 @@ code{font-family:Consolas,Menlo,"Courier New",monospace;font-size:12px;color:#e9
     <p class="small">The SHA-256 of blendbrowser_1.0.0.zip. The file here, on Gumroad and on GitHub is the same. Check yours on Windows with <code>certutil -hashfile blendbrowser_1.0.0.zip SHA256</code></p>
   </div></div>
 </div>
+
+<a class="btn" href="https://github.com/mikhaeltam/Blend-Browser" target="_blank" rel="noopener">View the code on GitHub &nbsp;&rarr;</a>
 
 <script>
 var l = new URLSearchParams(location.search).get("l");
